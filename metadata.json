@@ -1,0 +1,6 @@
+{
+  "name": "Aura",
+  "description": "Aura SoundWave - Apple Music styled local MP3 music player with physical equalizer sliders, visual presets, and persistent playlists",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

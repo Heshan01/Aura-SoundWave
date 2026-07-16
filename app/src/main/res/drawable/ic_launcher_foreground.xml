@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cyan Ring -->
+    <path
+        android:strokeColor="#8800E5FF"
+        android:strokeWidth="3"
+        android:pathData="M 54,32 A 22,22 0 1,1 53.9,32" />
+        
+    <!-- Purple Ring -->
+    <path
+        android:strokeColor="#88B388FF"
+        android:strokeWidth="3"
+        android:pathData="M 44,42 A 22,22 0 1,1 43.9,42" />
+        
+    <!-- Pink Ring -->
+    <path
+        android:strokeColor="#88FF4081"
+        android:strokeWidth="3"
+        android:pathData="M 64,42 A 22,22 0 1,1 63.9,42" />
+
+    <!-- Sound Wave -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 22,54 C 28,54 32,46 36,46 C 40,46 42,66 46,66 C 50,66 52,34 56,34 C 60,34 62,74 66,74 C 70,74 72,42 76,42 C 80,42 84,54 88,54" />
+        
+    <!-- Secondary Wave -->
+    <path
+        android:strokeColor="#AAFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 24,54 C 29,54 32,50 36,50 C 40,50 42,60 46,60 C 50,60 52,44 56,44 C 60,44 62,64 66,64 C 70,64 72,48 76,48 C 80,48 83,54 86,54" />
+</vector>
