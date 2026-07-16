@@ -31,7 +31,7 @@ Aura SoundWave is an Apple Music–styled local MP3 player for Android, built wi
 
 1. Clone this repository:
    ```bash
-   git clone <your-repo-url>
+   git clone <https://github.com/Heshan01/Aura-SoundWave.git>
    cd aura
    ```
 2. Open the project in Android Studio and let it sync/download the required Gradle dependencies.
